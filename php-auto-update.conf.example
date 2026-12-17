@@ -1,0 +1,7 @@
+PHP_LINK=/usr/local/bin/php
+APACHE_CONF=/etc/httpd/conf.d/virtual.conf
+APP_DIR=/var/www/example.com
+ARTISAN_NOTIFY_COMMAND=example:slack-notify
+HOSTS=(example.com staging.example.com)
+HEALTH_PATH=/health
+MAX_AGE=5400

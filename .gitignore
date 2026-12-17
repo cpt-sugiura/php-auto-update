@@ -1,0 +1,3 @@
+/php-auto-update.conf
+/php-auto-update.conf.*
+!/php-auto-update.conf.example
